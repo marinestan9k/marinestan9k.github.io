@@ -1,0 +1,120 @@
+body {
+    background-color: black;
+    color: white;
+    margin: 0;
+    background-image: url("img/background.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: "Verdana", sans-serif;
+    font-size: small;
+}
+
+a {
+    color: white;
+    cursor: url(cursor.png) 32 32, auto;
+    transition: 0.2s ease color;
+}
+
+a:hover {
+    color: gray;
+}
+
+#layout {
+    margin: 20px auto;
+    width: 670px;
+    border: 1px solid #8d8d8d;
+    background-color: #00000040;
+    backdrop-filter: blur(3px);
+    border-radius: 1em 1em 0 0;
+}
+
+#header {
+    justify-content: space-between;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #8d8d8d;
+    padding: 10px;
+    border-radius: 0.92em 0.92em 0 0;
+    background: linear-gradient(to bottom,
+        #72727290 0%,
+        #35353590 55%,
+        #1d1d1d90 55%,
+        #2e2e2e90 100%
+    );
+}
+
+#nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    margin: 0;
+    padding: 0.5em;
+}
+
+#nav > a {
+    border: 1px solid #8d8d8d;
+    padding: 5px;
+    text-align: center;
+    background: linear-gradient(to bottom,
+        #72727290 0%,
+        #35353590 55%,
+        #1d1d1d90 55%,
+        #2e2e2e90 100%
+    );
+    border-radius: 0.3em;
+    text-decoration: none;
+    transition: 0.1s ease font-size;
+}
+
+#nav > a:hover {
+    font-size: 14px;
+    color: white;
+}
+
+#container {
+    display: grid;
+    grid-template-areas:
+    "aside main";
+}
+
+#main {
+    padding: 10px;
+    grid-area: main;
+    width: 529px;
+}
+
+#aside {
+    width: 120px;
+    grid-area: aside;
+    border-right: 1px solid #8d8d8d;
+}
+
+#footer {
+    padding: 10px;
+}
+
+#footer p {
+    margin: 0;
+}
+
+.banner {
+    padding: 5px 0 5px 0;
+    background: linear-gradient(to bottom,
+        #be000090 0%,
+        #5c000090 55%,
+        #36000090 55%,
+        #4e000090 100%
+    );
+    border-top: 1px #610000 solid;
+    border-bottom: 1px #610000 solid;
+}
+
+.btn {
+    width: 88px;
+    height: 31px;
+    image-rendering: pixelated;
+}
+
+a > .btn:hover {
+    transform: translate(1px, 1px);
+}
