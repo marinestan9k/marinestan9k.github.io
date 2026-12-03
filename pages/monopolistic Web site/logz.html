@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="icon" type="image/x-icon" href="assets/favicons/favicon2.png">
+        <title>the funny logz</title>
+        <style>
+            html {
+                cursor: crosshair;
+            }
+
+            body {
+                width: 700px;
+                margin-top: 10px;
+                background-color: black;
+                color: #00ff00;
+                font-family: monospace;
+            }
+
+            ::-webkit-scrollbar {
+                width: 8px;
+                height: 8px;
+            }
+
+            ::-webkit-scrollbar-thumb {
+                background-color: #00ff00;
+            }
+
+            ::selection {
+                background-color: #00ff00;
+                color: black;
+            }
+
+            a {
+                color: #00ff00;
+                text-decoration: underline;
+                cursor: crosshair;
+            }
+
+            a:hover {
+                text-decoration: none;
+            }
+
+            #logArea {
+                height: 530px;
+                overflow: auto;
+                border: 1px solid #00ff00;
+                padding: 7px;
+            }
+
+            #logArea > p {
+                margin: 7px 0;
+                margin-top: 0;
+            }
+
+            @keyframes flicker {
+                0% {
+                opacity: 0.27861;
+                }
+                5% {
+                opacity: 0.34769;
+                }
+                10% {
+                opacity: 0.23604;
+                }
+                15% {
+                opacity: 0.90626;
+                }
+                20% {
+                opacity: 0.18128;
+                }
+                25% {
+                opacity: 0.83891;
+                }
+                30% {
+                opacity: 0.65583;
+                }
+                35% {
+                opacity: 0.67807;
+                }
+                40% {
+                opacity: 0.26559;
+                }
+                45% {
+                opacity: 0.84693;
+                }
+                50% {
+                opacity: 0.96019;
+                }
+                55% {
+                opacity: 0.08594;
+                }
+                60% {
+                opacity: 0.20313;
+                }
+                65% {
+                opacity: 0.71988;
+                }
+                70% {
+                opacity: 0.53455;
+                }
+                75% {
+                opacity: 0.37288;
+                }
+                80% {
+                opacity: 0.71428;
+                }
+                85% {
+                opacity: 0.70419;
+                }
+                90% {
+                opacity: 0.7003;
+                }
+                95% {
+                opacity: 0.36108;
+                }
+                100% {
+                opacity: 0.24387;
+                }
+            }
+            
+            html::after {
+                content: " ";
+                display: block;
+                position: absolute;
+                top: 0;
+                left: 0;
+                bottom: 0;
+                right: 0;
+                background: rgba(18, 16, 16, 0.1);
+                opacity: 0;
+                z-index: 2;
+                pointer-events: none;
+                animation: flicker 0.15s infinite;
+            }
+
+            html::before{
+                content: " ";
+                display: block;
+                position: absolute;
+                top: 0;
+                left: 0;
+                bottom: 0;
+                right: 0;
+                background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+                z-index: 2;
+                background-size: 100% 2px, 3px 100%;
+                pointer-events: none;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 style="margin-top: 0;">the logz</h1>
+        <p>essentially, an updates page.<br>
+            view archive <a href="https://monopolygaming.github.io/NeocitiesArchive/archives/v5/blogs.html">here</a>
+        </p>
+        <div id="logArea">
+            <p>[26/11/2025]: removed the "calm1.mp3" used in the about page, replaced the header image with the lower quality version.</p>
+            <p>[27/10/2025]: added a graphix.html page</p>
+            <p>[18/10/2025]: Fixed the bug where stamps and blinkies on about page was missing</p>
+            <p>[14/10/2025]: testing the thing !!1</p>
+        </div>
+        <p><a href="index.html">go BACK...</a></p>
+    </body>
+</html>
