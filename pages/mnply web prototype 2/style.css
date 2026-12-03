@@ -1,0 +1,35 @@
+body {
+    background-color: black;
+    color: white;
+    margin: 0;
+}
+
+a {
+    color: white;
+}
+
+.btn {
+    image-rendering: pixelated;
+    width: 88px;
+    height: 31px;
+}
+
+a > .btn:hover {
+    transform: translate(1px, 1px);
+}
+
+.title {
+    border-bottom: 1px dotted white;
+    font-style: italic;
+    margin: 8px 0;
+}
+
+.container {
+    width: 548px;
+    margin: 30px auto;
+}
+
+#footer {
+    text-align: center;
+    font-size: small;
+}

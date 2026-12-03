@@ -1,0 +1,73 @@
+body {
+    background-color: black;
+    background-image: url(img/stars3.gif);
+    color: white;
+    margin: 0;
+}
+
+a {
+    color: white;
+}
+
+.btn {
+    image-rendering: pixelated;
+    width: 88px;
+    height: 31px;
+}
+
+a > .btn:hover {
+    transform: translate(1px, 1px);
+}
+
+.title {
+    border-bottom: 1px dotted white;
+    font-style: italic;
+    margin: 8px 0;
+}
+
+ul {
+    padding-left: 22px;
+    margin: 0;
+}
+            
+ul > li {
+    margin: 8px 0;
+}
+
+.container {
+    width: 580px;
+    margin: 30px auto;
+    border: 1px dotted white;
+    background-color: black;
+    padding: 10px;
+}
+
+.header {
+    padding-bottom: 10px;
+    border-bottom: 1px dotted white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.banner {
+    width: 232px;
+    border: 1px solid #610000;
+    background: linear-gradient(to bottom, #8d0000 0%, #460000 55%, #250000 55%, #5f0000 100% );
+    padding: 2px 0;
+}
+
+.logo {
+    font-weight: normal;
+    margin: 0;
+}
+
+.content {
+    margin: 10px 0;
+}
+
+.footer {
+    border-top: 1px dotted white;
+    padding-top: 10px;
+    text-align: center;
+}
